@@ -1,0 +1,13 @@
+{
+ "health_endpoint": "/heartbeat",
+ "predict_endpoint": "/score",
+ "port": 8000,
+ "health_response": {"status": "running", "model": "best_model", "version": "1.0"},
+ "test_input": {
+   "gpu_memory_gb": 43,
+   "batch_size": 180,
+   "model_params_millions": 4369,
+   "queue_depth": 14
+ },
+ "prediction": 22.648207138897412
+}
